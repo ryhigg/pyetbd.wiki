@@ -17,9 +17,9 @@ To set up the experiment settings with the current code, they must be given to t
 - method of recombination***: given to the `AnOrganism` object
 
 
-* only 'linear' is implemented currently
-** only 'circular' is implemented currently
-*** only 'bitwise' is implemented currently
+- * only 'linear' is implemented currently
+- ** only 'circular' is implemented currently
+- *** only 'bitwise' is implemented currently
 
 ## Schedule Settings
 
@@ -30,8 +30,8 @@ To set up the experiment settings with the current code, they must be given to t
 - interval function**: given to `IntervalSchedule` object
 - mean of the fitness density function: given to `IntervalSchedule` object
 
-*only interval schedules are implemented currently
-** this takes a function from the equations.py file in the utils folder. I used this so that the intervals could be fixed, drawn from an exponential distribution, or generated with the Fleshler Hoffman method (the Fleshler Hoffman method is not implemented)
+- *only interval schedules are implemented currently
+- ** this takes a function from the equations.py file in the utils folder. I used this so that the intervals could be fixed, drawn from an exponential distribution, or generated with the Fleshler Hoffman method (the Fleshler Hoffman method is not implemented)
 
 
 ## Concurrent Schedules
