@@ -1,2 +1,5 @@
 # Welcome to the pyETBD wiki!
 
+## Getting Started
+- Visit [[Running an Experiment]] to learn how to run an experiment
+- Visit [[Dependecy Explanation]] to learn about why each dependency is included and how they might be used for improvements/new features
