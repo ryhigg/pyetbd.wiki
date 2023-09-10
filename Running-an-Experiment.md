@@ -12,9 +12,9 @@ To set up the experiment settings with the current code, they must be given to t
 - mutation rate: given to the `AnOrganism` object
 - lower bound of the phenotypic range: given to the `AnOrganism` object
 - upper bound of the phenotypic range: given to the `AnOrganism` object
-- a form of the fitness density function*: given to the `AnOrganism` object
-- landscape for how fitness values are calculated**: given to the `AnOrganism` object
-- method of recombination***: given to the `AnOrganism` object
+- a form of the fitness density function<sup>1</sup>: given to the `AnOrganism` object
+- landscape for how fitness values are calculated<sup>2</sup>: given to the `AnOrganism` object
+- method of recombination<sup>3</sup>: given to the `AnOrganism` object
 
 
 <sup>1</sup> Only 'linear' is implemented currently.
@@ -26,11 +26,11 @@ To set up the experiment settings with the current code, they must be given to t
 
 ## Schedule Settings
 
-### Interval Schedule*
+### Interval Schedule<sup>4</sup>
 - response class lower bound: given to `IntervalSchedule` object
 - response class upper bound: given to `IntervalSchedule` object
 - interval mean: given to `IntervalSchedule` object
-- interval function**: given to `IntervalSchedule` object
+- interval function<sup>5</sup>: given to `IntervalSchedule` object
 - mean of the fitness density function: given to `IntervalSchedule` object
 
 <sup>4</sup> Only interval schedules are implemented currently.
