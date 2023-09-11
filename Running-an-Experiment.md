@@ -30,15 +30,15 @@ To set up the experiment settings with the current code, they must be given to t
 - response class lower bound: given to `IntervalSchedule` object
 - response class upper bound: given to `IntervalSchedule` object
 - interval mean: given to `IntervalSchedule` object
-- interval function<sup>5</sup>: given to `IntervalSchedule` object
+- interval type<sup>5</sup>: given to `IntervalSchedule` object
 - mean of the fitness density function: given to `IntervalSchedule` object
 
 <sup>4</sup> Only interval schedules are implemented currently.
 
-<sup>5</sup> This takes a function from the equations.py file in the utils folder. I used this so that the intervals could be fixed, drawn from an exponential distribution, or generated with the Fleshler Hoffman method (the Fleshler Hoffman method is not implemented).
+<sup>5</sup> Only "random" and "fixed" are implemented currently.
 
 ## Concurrent Schedules
 
-The `ConcurrentSchedRunner` class can be used to run concurrent schedules. It takes the organism settings as a tuple, schedule settings for the left schedule as a tuple, and schedule settings for the right schedule as a tuple. However, it may be more flexible to modify this so that the arguments for building the organism schedules can be passed as a dictionary. The `.run()` method will run 1 generation. The `ConcurrentSchedRunner` object will also store the emissions, the reinforcers, and the responses for both alternatives in a dictionary.
+The `ConcurrentSchedRunner` class can be used to run concurrent schedules. It takes the organism settings as a dictionary, schedule settings for the left schedule as a dictionary, and schedule settings for the right schedule as a dictionary. The `.run()` method will run 1 generation. The `ConcurrentSchedRunner` object will also store the emissions, the reinforcers, and the responses for both alternatives in a dictionary.
 
 
