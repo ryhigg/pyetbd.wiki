@@ -49,7 +49,10 @@ On the top half of the left side of the window, you can see all of the experimen
 ### Experiment Runner
 Once you have saved your experiments, you can click on the 'Experiment Runner' tab. Enter the name of your '.json' experiments file that you built and click the 'Run' button to run your experiment. The progress of the experiment will be shown in the terminal you used to run your Python script that created the GUI.
 
-## Data Output
+# Instructions for running an experiment via the script method
+...
+
+# Data Output
 Once each experiment is done, it will save a .csv and .xlsx file named whatever you put in the File Stub field for that experiment. The .csv file contains the data for each generation, and the .xlsx file contains the experiment's settings in the 'params' tab and the data in the 'data' tab. The data here is grouped into 500 generation bins.
 
 
