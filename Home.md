@@ -1,4 +1,4 @@
-# Welcome to the pyETBD wiki!
+# Welcome to the pyetbd wiki!
 
 ## Getting Started
 - Visit [[Running an Experiment]] to learn how to run an experiment
