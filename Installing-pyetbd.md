@@ -1,4 +1,4 @@
-# Installing pyETBD
+# Installing pyetbd
 
 Install Python if you do not already have it installed by going to https://www.python.org/downloads/
 
