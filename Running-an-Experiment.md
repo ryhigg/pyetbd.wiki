@@ -7,7 +7,7 @@ The first option provides more flexibility and is recommended for users with pro
 Once you have [installed pyETBD](https://github.com/ryhigg/pyETBD/wiki/Installing-pyETBD), you will open the folder on your computer where you want the data files to be saved. You will then use a text editor (e.g., notepad, TextEdit, Visual Studio Code, etc.) to save a file into this folder; you can name it whatever you like as long as it ends in '.py'. For example, you might name it 'my_experiment.py'. Then you can copy the following text into the file:
 
 ```
-from pyETBD.experiment_gui import ExperimentGUI
+from pyetbd.experiment_gui import ExperimentGUI
 
 gui = ExperimentGUI()
 gui.run()
