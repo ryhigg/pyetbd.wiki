@@ -1,7 +1,7 @@
 # Running an Experiment
 There are two options for running an experiment. One is to write a '.json' file with the settings for your experiment and write a Python script to run the experiment, and the other is to use the built-in GUI (graphical user interface) to write a '.json' file with the settings for your experiment and running it via the GUI.
 
-The first option provides more flexibility and is recommended for users with programming/Python experience. The second option requires minimal knowledge of Python and programming; it also has the added benefit of ensuring that there are no errors in the formatted of the experiment '.json' file.
+The first option provides more flexibility and is recommended for users with programming/Python experience. The second option requires minimal knowledge of Python and programming; it also has the added benefit of ensuring that there are no errors in the formatting of the experiment '.json' file.
 
 # Instructions for running an experiment via the GUI method
 Once you have [installed pyETBD](https://github.com/ryhigg/pyETBD/wiki/Installing-pyETBD), you will open the folder on your computer where you want the data files to be saved. You will then use a text editor (e.g., notepad, TextEdit, Visual Studio Code, etc.) to save a file into this folder; you can name it whatever you like as long as it ends in '.py'. For example, you might name it 'my_experiment.py'. Then you can copy the following text into the file:
