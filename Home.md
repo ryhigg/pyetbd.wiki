@@ -1,5 +1,10 @@
-# Welcome to the pyetbd wiki!
+# Welcome to the pyetbd wiki
 
-## Getting Started
-- Visit [[Running an Experiment]] to learn how to run an experiment
-- Visit [[Dependencies Explanation]] to learn about why each dependency is included and how they might be used for improvements/new features
+If you are familiar with Python, you can use the [[Quick Start Guide for Users Familiar with Python]] to get started.
+
+If you are not familiar with Python, you can use the [[Quick Start Guide for Users Not Familiar with Python]] to get started.
+
+## Guides
+- [[GUI Guide]]
+
+
