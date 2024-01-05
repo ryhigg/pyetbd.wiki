@@ -28,8 +28,14 @@ To check that Python was installed correctly, go back to VS code and at the top 
 
 Click the 'Terminal' option and then click 'New Terminal'. A terminal window should open at the bottom of your screen. In the terminal window, type the following command and press enter:
 
+If you are on Windows:
 ```
 python --version
+```
+
+If you are on MacOS/Linux:
+```
+python3 --version
 ```
 
 If Python was installed correctly, you should see the following output:
