@@ -6,5 +6,5 @@ If you are not familiar with Python, you can use the [[Quick Start Guide for Use
 
 ## Guides
 - [[pyetbd GUI]]
-
+- [[pyetbd Settings Guide]]
 
