@@ -83,4 +83,59 @@ json key: "mean"
 
 This is the mean interval or ratio for the schedule depending on whether it is an interval or ratio schedule.
 
+**This Alt1, Alt2 format repeats, so from this point, only Alt1 will be shown, but all the json keys are identical, the only difference is the index of the dictionary they are provided in**
+
+### Alt1 Schedule Type
+json key: "schedule_type"
+
+This is the type of the schedule ("fixed", "variable", "random").
+
+>**Note:** Only "random" is implemented right now
+
+### Alt1 Schedule Subtype
+json key: "schedule_subtype"
+
+This is whether the schedule is a "ratio" or "interval" schedule.
+
+### Alt1 Response Class Lower Bound
+json key: "response_class_lower_bound"
+
+This is the lower bound of the response class for the alternative.
+
+### Alt1 Response Class Upper Bound
+json key: "response_class_upper_bound"
+
+This is the upper bound of the response class for the alternative.
+
+>**Note:** This is actually 1 greater than the upper bound to remain consistent with Python's 'range()' function. For example, if the response class ranges from 471 to 511, the provided upper bound here should be 512.
+
+### Alt1 Response Class Size
+json key: "response_class_size"
+
+This is the size of the response class. Typically this will be made to include all of the values in the lower-upper range, however, this provides flexibility in creating response classes.
+
+- Response Class Size Example 1:
+
+If you want a typical response class, for example, 471-511, then simply set this value to 41 and the response class will include 471, 511, and all values in between. Recall that the provided upper bound should be 512 to achieve this.
+
+- Response Class Size Example 2:
+
+If you want a response class that includes 200 random behaviors from the range 0 - 1023, you can set this value to 200 and the provided lower bound should be 0, and the provided upper bound should be 1024. To exclude values from another response class see the next set of settings.
+
+### Alt1 Excluded Lower Bound
+json key: "excluded_lower_bound"
+
+This is the lower bound of the range of values to exclude from being included in the response class.
+
+### Alt1 Excluded Upper Bound
+json key: "excluded_upper_bound"
+
+This is the upper bound of the range of values to exclude from being included in the response class.
+
+>**Note:** This is actually 1 greater than the upper bound to remain consistent with Python's 'range()' function. For example, if you want to exclude 471 to 511, you would set this value to 512. If you don't want to exclude any values, set both the lower and upper bounds to 0.
+
+
+
+
+
 
