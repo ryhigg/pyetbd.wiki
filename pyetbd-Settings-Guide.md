@@ -71,10 +71,16 @@ json key: "reinitialize_population"
 This is either true or false and says whether the artificial organism's population will be cleared and reinitialized with a random population at the beginning of each new schedule arrangement.
 
 ## Schedule Settings
-> **Note:** Schedules are provided as a list of dictionaries. The 0th dictionary in the list will be the settings for the 1st alternative and the 1st dictionary in the list will be the settings for the 2nd alternative. You could have only one alternative, or as many as you want by changing the number of dictionaries in the list; however, the GUI only supports 2 alternatives, though it can still support single schedules as you will see below.
+> **Note:** Schedules are provided as a list of dictionaries. The 0th dictionary in the list will be the settings for the 1st alternative and the 1st dictionary in the list will be the settings for the 2nd alternative. See the [['.json' Format Example]]. You could have only one alternative, or as many as you want, by changing the number of dictionaries in the list; however, the GUI only supports 2 alternatives, though it can still support single schedules, as you will see below.
 
 ### Alt1 Mean(Interval/Ratio)
 json key: "mean"
 
+This is the mean interval or ratio for the schedule depending on whether it is an interval or ratio schedule.
+
+### Alt2 Mean(Interval/Ratio)
+json key: "mean"
+
+This is the mean interval or ratio for the schedule depending on whether it is an interval or ratio schedule.
 
 
