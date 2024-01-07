@@ -20,7 +20,7 @@ pip3 install pyetbd
 ## Usage
 
 ### Experiment Creation
-The pyetbd accepts inputs from '.json' files. You can either write the file manually by referencing the [[pyetbd Settings Guide]] or use the [[pyetbd GUI]], which will write a '.json' file for you.
+The pyetbd accepts inputs from '.json' files. You can either write the file manually by referencing the [[pyetbd Settings Guide]] and [['.json' Format Example]], or use the [[pyetbd GUI]], which will write a '.json' file for you.
 
 ### Experiment Execution
 To run an experiment, you can use a Python script like the following:
