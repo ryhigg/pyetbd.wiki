@@ -82,7 +82,7 @@ If you see an error message, the installation may have failed. You can try reins
 ## Running an Experiment
 It is recommended for users unfamiliar with Python to run experiments via the [[pyetbd GUI]]. Please refer to that page for instructions on how to use the Graphical user interface (GUI).
 
-To run the experiment using VS code, you should first go to the 'File' option at the top of the screen or window and click 'Open Folder'. Then navigate to the folder where you want to save your experiment files and click 'Select Folder'. Then go to the 'File' option again and click 'New File'. A prompt will appear asking you to enter a file name. Enter 'gui.py' and press enter. Then a window will open showing you your file explorer. Ensure that the file explorer is showing the folder where you want to save your experiment files. Then you can save your file and it should open in the editor window of VS code. In the editor window, paste the following code:
+To run the experiment using VS code, you should first go to the 'File' option at the top of the screen or window and click 'Open Folder'. Then navigate to the folder where you want to save your experiment files and open the folder. Then go to the 'File' option again and click 'New File'. A prompt will appear asking you to enter a file name. Enter 'gui.py' and press enter. Then a window will open showing you your file explorer. Ensure that the file explorer is showing the folder where you want to save your experiment files. Then you can save your file and it should open in the editor window of VS code. In the editor window, paste the following code:
 
 ```python
 from pyetbd.experiment_gui import ExperimentGUI
@@ -103,7 +103,7 @@ If you are on MacOS/Linux:
 python3 gui.py
 ```
 
-This will launch the GUI. It may take a few moments to appear. Once it appears, you can use it to create and run experiments. Please refer to the [[pyetbd GUI]] page for instructions on how to use the GUI.
+It may take a few moments for the GUI to appear. Once it appears, you can use it to create and run experiments. Please refer to the [[pyetbd GUI]] page for instructions on how to use the GUI.
 
 ## Data Output
 The pyetbd will output a '.csv' file and a '.xlsx' file for each experiment. The '.csv' file contains the raw data from each generation, while the '.xlsx' file contains the experiment settings under the 'params' tab and the data grouped into 500 generation bins under the 'data' tab.
