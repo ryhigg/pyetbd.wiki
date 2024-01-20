@@ -67,22 +67,37 @@ This will install pyetbd and all of its dependencies. It may take a few minutes 
 
 To check that pyetbd was installed correctly, in the terminal window, type the following command and press enter:
 
+Windows:
 ```
-pyetbd --version
+pip show pyetbd
+```
+
+MacOS/Linux:
+```
+pip3 show pyetbd
 ```
 
 If pyetbd was installed correctly, you should see output similar to the following:
 
 ```
-pyetbd x.x.x
+Name: pyetbd
+Version: 0.1.4
+Summary: McDowell's (2004) ETBD implemented in Python
+Home-page: 
+Author: Ryan Higginbotham
+Author-email: ryanhigginbotham@ufl.edu
+License: 
+Location: /Path/to/your/pyetbd
+Requires: numba, numpy, openpyxl, pandas
+Required-by: 
 ```
 
 If you see an error message, the installation may have failed. You can try reinstalling, and you can also try restarting VS code or your computer.
 
 ## Running an Experiment
-It is recommended for users unfamiliar with Python to run experiments via the [[pyetbd GUI]]. Please refer to that page for instructions on how to use the Graphical user interface (GUI).
+It is recommended for users unfamiliar with Python to run experiments via the pyetbd GUI. This makes it easy to create experiments, however, it is less flexible.
 
-To run the experiment using VS code, you should first go to the 'File' option at the top of the screen or window and click 'Open Folder'. Then navigate to the folder where you want to save your experiment files and open the folder. Then go to the 'File' option again and click 'New File'. A prompt will appear asking you to enter a file name. Enter 'gui.py' and press enter. Then a window will open showing you your file explorer. Ensure that the file explorer is showing the folder where you want to save your experiment files. Then you can save your file and it should open in the editor window of VS code. In the editor window, paste the following code:
+To run the experiment via the GUI using VS code, you should first go to the 'File' option at the top of the screen or window and click 'Open Folder'. Then navigate to the folder where you want to save your experiment files and open the folder. Then go to the 'File' option again and click 'New File'. A prompt will appear asking you to enter a file name. Enter 'gui.py' and press enter. Then a window will open showing you your file explorer. Ensure that the file explorer is showing the folder where you want to save your experiment files. Then you can save your file and it should open in the editor window of VS code. In the editor window, paste the following code:
 
 ```python
 from pyetbd.experiment_gui import ExperimentGUI
