@@ -81,7 +81,7 @@ If pyetbd was installed correctly, you should see output similar to the followin
 
 ```
 Name: pyetbd
-Version: 0.1.4
+Version: 0.2.1
 Summary: McDowell's (2004) ETBD implemented in Python
 Home-page: 
 Author: Ryan Higginbotham
@@ -121,7 +121,7 @@ python3 gui.py
 It may take a few moments for the GUI to appear. Once it appears, you can use it to create and run experiments. Please refer to the [[pyetbd GUI]] page for instructions on how to use the GUI.
 
 ## Data Output
-The pyetbd will output a '.csv' file and a '.xlsx' file for each experiment. The '.csv' file contains the raw data from each generation, while the '.xlsx' file contains the experiment settings under the 'params' tab and the data grouped into 500 generation bins under the 'data' tab.
+The pyetbd will output a '.csv' file and a '.xlsx' file for each experiment. The '.csv' file contains the raw data from each generation, while the '.xlsx' file contains the experiment settings under the 'Settings' tab and the data grouped into 500 generation bins under the 'Data' tab.
 
 
 
