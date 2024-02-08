@@ -26,14 +26,14 @@ The pyetbd accepts inputs from '.json' files. You can either write the file manu
 To run an experiment, you can use a Python script like the following:
 
 ```python
-from pyetbd.experiment_handler import ExperimentHandler
+from pyetbd.experiment_runner import ExperimentRunner
 
 INPUT_FILE = 'path/to/input/file.json'
-OUTPUT_PATH = 'path/to/output/folder'
+OUTPUT_PATH = 'path/to/output/folder/'
 
 def main():
-    experiment_handler = ExperimentHandler(INPUT_FILE, OUTPUT_PATH)
-    experiment_handler.giddyup()
+    runner = ExperimentRunner(INPUT_FILE, OUTPUT_PATH)
+    runner.giddyup()
 
 if __name__ == '__main__':
     main()
