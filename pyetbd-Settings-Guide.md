@@ -49,14 +49,14 @@ json key: "fdf_type"
 
 This is the form of the fitness density function (FDF) used in the selection rule.
 
-> **Note:** Currently, only "linear" is implemented
+> **Note:** Currently, only "linear_fdf" is implemented
 
 ### Fitness Landscape
 json key: "fitness_landscape"
 
 This is related to how fitness values are calculated. 
 
-> **Note:** Currently only "circular" is implemented. In a "circular" fitness landscape, if the phenotypes range from 0 to 1023, then 1 and 1023 are both 1 unit from 0.
+> **Note:** Currently only "circular_landscape" is implemented. In a "circular" fitness landscape, if the phenotypes range from 0 to 1023, then 1 and 1023 are both 1 unit from 0.
 
 ### Recombination Method
 json key: "recombination_method"
