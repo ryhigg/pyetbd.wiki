@@ -11,7 +11,7 @@ To install VS code, go to the [VS Code website](https://code.visualstudio.com/) 
 Once VS code is installed, you will be prompted with some steps to set it up. Feel free to skip these steps for now.
 
 ### Installing Python
-To install Python 3.11.5 (the recommended version), go to the [Python website page for version 3.11.5](https://www.python.org/downloads/release/python-3115/) and scroll down to the bottom of the page where you will see a section titled 'Files'. In this section, click the link for the installer appropriate for your os (Mac, Windows, Linux). Once the download is complete, run the installer and follow the instructions. You can leave all of the default settings as they are.
+To install Python 3.11.5, go to the [Python website page for version 3.11.5](https://www.python.org/downloads/release/python-3115/) and scroll down to the bottom of the page where you will see a section titled 'Files'. In this section, click the link for the installer appropriate for your os (Mac, Windows, Linux). Once the download is complete, run the installer and follow the instructions. You can leave all of the default settings as they are.
 
 #### Checking your Python Installation
 To check that Python was installed correctly, go back to VS code and at the top of your window or screen you should see a bar with the options:
